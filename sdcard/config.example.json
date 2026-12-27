@@ -1,0 +1,108 @@
+{
+  "backend": "Pi-Star",
+  "wifi_ssid": "",
+  "wifi_pass": "",
+  "pistar_host": "",
+  "svxlink_enabled": false,
+  "svxlink_source": "url",
+  "svxlink_host": "",
+  "svxlink_api_path": "/index.php",
+  "svxlink_api_token": "",
+  "device_callsign": "13MAD86",
+  "theme_color": "#35C2FF",
+  "refresh_ms": 5000,
+  "callsign_hold_ms": 15000,
+  "api_utc_to_local_time": true,
+  "timezone_tz": "CET-1CEST,M3.5.0/2,M10.5.0/3",
+  "brightness": 157,
+  "flip_screen": false,
+  "desktop_cursor_visible": false,
+  "screensaver_enabled": true,
+  "screensaver_timeout_ms": 240000,
+  "screensaver_dim_brightness": 31,
+  "weather_enabled": false,
+  "weather_refresh_minutes": 10,
+  "weather_lat": "",
+  "weather_lon": "",
+  "weather_api_key": "",
+  "radioid_lookup_enabled": true,
+  "radioid_users_api_base": "https://radioid.net/api/users?callsign=",
+  "touch_mode_ssh_enabled": true,
+  "pistar_ssh_user": "pi-star",
+  "pistar_ssh_pass": "",
+  "pistar_ssh_port": 22,
+  "svxlink_ssh_enabled": false,
+  "svxlink_ssh_user": "svxlink",
+  "svxlink_ssh_pass": "",
+  "svxlink_ssh_port": 22,
+  "quick_actions": [
+    {
+      "enabled": true,
+      "use_sudo": true,
+      "label": "Reboot MMDVM",
+      "command": "reboot"
+    },
+    {
+      "enabled": true,
+      "use_sudo": true,
+      "label": "Update MMDVM",
+      "command": "pistar-update"
+    },
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    },
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    }
+  ],
+  "svxlink_actions": [
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    },
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    },
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    },
+    {
+      "enabled": false,
+      "use_sudo": false,
+      "label": "",
+      "command": ""
+    }
+  ],
+  "theme": {
+    "bg": "#101418",
+    "panel": "#182029",
+    "panel2": "#203039",
+    "border": "#39485A",
+    "text": "#EEF2FF",
+    "subtext": "#ACBACD",
+    "accent": "#5AAEE6",
+    "good": "#29CE73",
+    "warn": "#F6C608",
+    "bad": "#E64C39",
+    "live": "#F69D10",
+    "rx": "#20AE62",
+    "tx": "#3199DE",
+    "tabIdle": "#39556A",
+    "tabActive": "#5AAEE6"
+  },
+  "mmdvm_enabled": true
+}
