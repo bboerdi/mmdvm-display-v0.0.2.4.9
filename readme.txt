@@ -1,3 +1,13 @@
+MMDVM Display by 13MAD86 / Martin - Use at your own risk.
+
+A touchscreen ESP32 dashboard for monitoring an MMDVM hotspot running Pi-Star, WPSD or Pi-Star OS.
+
+See UPDATE.md for Pi-Star OS helper setup, LovyanGFX and the CYD 7-inch build.
+
+This project connects to your hotspot over Wi-Fi and shows live radio activity, last-heard stations, status information, frequencies, signal quality, and basic device stats on a small TFT display.
+
+This software is intended for amateur radio hotspot monitoring and display use.
+
 Changelog
 Version-Number 0.2.4.9 /OE7BOE/Robert
 
@@ -13,15 +23,7 @@ Modified:
 - Red and green remain off between blue standby flashes; new heard stations still trigger three short green flashes.
 - Documented CYD touch, no-touch, BOOT-navigation, and partition/build-flash options.
 
-MMDVM Display by 13MAD86 / Martin - Use at your own risk.
 
-A touchscreen ESP32 dashboard for monitoring an MMDVM hotspot running Pi-Star, WPSD or Pi-Star OS.
-
-See UPDATE.md for Pi-Star OS helper setup, LovyanGFX and the CYD 7-inch build.
-
-This project connects to your hotspot over Wi-Fi and shows live radio activity, last-heard stations, status information, frequencies, signal quality, and basic device stats on a small TFT display.
-
-This software is intended for amateur radio hotspot monitoring and display use.
 
 
 ***** Features *****
