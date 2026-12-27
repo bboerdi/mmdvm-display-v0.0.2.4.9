@@ -1,8 +1,21 @@
 MMDVM Display Changelog
 =======================
 
-v0.0.2.4.9
+v0.0.2.4.9 (by /OE7BOE/Robert)
 ----------
+brief:
+Added:
+- No-touch CYD firmware option, with the touchscreen disabled.
+- Short BOOT-button presses cycle through the display pages.
+- Hold BOOT for 3 seconds to enter deep sleep; while asleep, hold BOOT for another 3 seconds to wake and resume startup.
+- Blue standby indication: a brief blue flash about every two seconds using timer wakeups; Wi-Fi stays off during standby.
+
+Modified:
+- The RGB indicator uses separate active-low outputs (red GPIO4, green GPIO16, blue GPIO17).
+- Wi-Fi-connected status gives a 200 ms green flash followed by a 9-second pause; disconnected status flashes red slowly.
+- Red and green remain off between blue standby flashes; new heard stations still trigger three short green flashes.
+- Documented CYD touch, no-touch, BOOT-navigation, and partition/build-flash options.
+
 CYD ILI9341 deep sleep and Wi-Fi RGB status
 
 - [Added] 3-second ESP32 deep sleep/wake to CYD ILI9341 touch and no-touch firmware targets.
@@ -21,7 +34,10 @@ CYD ILI9341 deep sleep and Wi-Fi RGB status
 - [Optimized] CYD OTA builds omit unused TFT_eSPI fonts so both ILI9341 variants fit their OTA app slots.
 - [Changed] Display version updated to 0.0.2.4.9.
 
-v0.0.2.4
+
+
+
+
 --------
 Pi-Star OS mode control, three SVXLink dashboards and 7-inch CYD support
 

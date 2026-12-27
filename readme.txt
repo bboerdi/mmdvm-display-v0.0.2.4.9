@@ -8,23 +8,6 @@ This project connects to your hotspot over Wi-Fi and shows live radio activity, 
 
 This software is intended for amateur radio hotspot monitoring and display use.
 
-Changelog
-Version-Number 0.2.4.9 /OE7BOE/Robert
-
-Added:
-- No-touch CYD firmware option, with the touchscreen disabled.
-- Short BOOT-button presses cycle through the display pages.
-- Hold BOOT for 3 seconds to enter deep sleep; while asleep, hold BOOT for another 3 seconds to wake and resume startup.
-- Blue standby indication: a brief blue flash about every two seconds using timer wakeups; Wi-Fi stays off during standby.
-
-Modified:
-- The RGB indicator uses separate active-low outputs (red GPIO4, green GPIO16, blue GPIO17).
-- Wi-Fi-connected status gives a 200 ms green flash followed by a 9-second pause; disconnected status flashes red slowly.
-- Red and green remain off between blue standby flashes; new heard stations still trigger three short green flashes.
-- Documented CYD touch, no-touch, BOOT-navigation, and partition/build-flash options.
-
-
-
 
 ***** Features *****
 - Live and last-heard view for hotspot traffic
